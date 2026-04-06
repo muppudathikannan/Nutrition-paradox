@@ -1,0 +1,6 @@
+streamlit
+streamlit-option-menu
+seaborn
+pandas
+mysql-connector-python
+numpy
